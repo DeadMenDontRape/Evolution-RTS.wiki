@@ -19,7 +19,7 @@ Anyway as for the Intercept and Move/Fight/Patrol buttons,  I think the intercep
 
 Ideally:
 
-If possible, separate out the default right-click move and the shortcut key move command for added functionality.
+If possible, separate out the default right-click move and the shortcut key move command (ie. movement my pressing M or using the UI button) for added functionality.
 
 * Right-click move : maneuver
 * Shortcut key move : stay
