@@ -1,5 +1,7 @@
 Re: what I said yesterday, I meant these
 
+![UI buttons](https://github.com/DeadMenDontRape/stuff/blob/master/uibuttons.jpg)
+
 I wanted to make some UI changes when I decided to help join in with the devving thing anyway, and when Tet said he found the UI a bit overwhelming it occurred to me that the easiest way to help with that would be to remove some of the more useless buttons and so reduce the amount of stuff the game implies you need to understand
 
 Specifically:
